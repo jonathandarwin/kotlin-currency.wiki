@@ -6,3 +6,4 @@ Here is a todo list that can be done to improve this repository :
 5. Replace LiveData with Flow
 6. Use jetpack compose
 7. Move dependencies to specific gradle file
+8. Implement chucker
